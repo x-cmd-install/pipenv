@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/pypa/pipenv/releases/458481157",
-  "assets_url": "https://api.github.com/repos/pypa/pipenv/releases/458481157/assets",
-  "upload_url": "https://uploads.github.com/repos/pypa/pipenv/releases/458481157/assets{?name,label}",
-  "html_url": "https://github.com/pypa/pipenv/releases/tag/v2026.12.1",
-  "id": 458481157,
+  "url": "https://api.github.com/repos/pypa/pipenv/releases/464252120",
+  "assets_url": "https://api.github.com/repos/pypa/pipenv/releases/464252120/assets",
+  "upload_url": "https://uploads.github.com/repos/pypa/pipenv/releases/464252120/assets{?name,label}",
+  "html_url": "https://github.com/pypa/pipenv/releases/tag/v2026.12.2",
+  "id": 464252120,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOBL06l84bU94F",
-  "tag_name": "v2026.12.1",
+  "node_id": "RE_kwDOBL06l84bq-zY",
+  "tag_name": "v2026.12.2",
   "target_commitish": "main",
-  "name": "Release v2026.12.1",
+  "name": "Release v2026.12.2",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-11-25T18:19:27Z",
-  "updated_at": "2026-11-25T18:20:17Z",
-  "published_at": "2026-11-25T18:20:00Z",
+  "created_at": "2026-12-01T03:43:49Z",
+  "updated_at": "2026-12-01T03:44:36Z",
+  "published_at": "2026-12-01T03:44:18Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/pypa/pipenv/tarball/v2026.12.1",
-  "zipball_url": "https://api.github.com/repos/pypa/pipenv/zipball/v2026.12.1",
-  "body": "## 🤖 AI-Generated Changelog\n\n## Fixed\n\n- Preserve shorthand markers (e.g., `; sys_platform == 'win32'`) in requirements when using `--no-lock`\n- Normalize package names written to `pylock.toml` to ensure consistent formatting\n- Display pip's stderr output when a package uninstall fails during `pipenv clean`, improving error visibility\n\n---\n\n🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.12.0...v2026.12.1\n"
+  "tarball_url": "https://api.github.com/repos/pypa/pipenv/tarball/v2026.12.2",
+  "zipball_url": "https://api.github.com/repos/pypa/pipenv/zipball/v2026.12.2",
+  "body": "## 🤖 AI-Generated Changelog\n\n## Fixed\n\n- Resolved crash when encountering malformed entries in `[scripts]` section of Pipfile; errors are now reported gracefully\n- Fixed shorthand Pipfile marker keys being silently dropped during dependency resolution\n- Corrected grouping of `or`-markers before joining shorthand marker keys to ensure accurate dependency evaluation\n- Fixed extra markers being incorrectly translated when processing dependencies\n- Preserved environment variable username placeholders in redacted URLs instead of stripping them\n- Fixed `--categories` option to accept `default` and `develop` values when used with `--from-pipfile` and `--no-lock`\n- Fixed VCS revision splitting to only occur after the netloc, preventing incorrect parsing when the VCS host is an unexpanded variable\n\n---\n\n🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.12.1...v2026.12.2\n"
 }
