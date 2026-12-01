@@ -14,11 +14,11 @@ x install pipenv
 
 ## Code insight
 
-Total: **260,786** lines of code across **867** files in the top 5 languages.
+Total: **260,880** lines of code across **869** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 252,753 | 15,623 | 33,034 | 816 |
+| Python | 252,853 | 15,625 | 33,052 | 818 |
 | Html | 4,428 | 12 | 17 | 6 |
 | Toml | 1,939 | 33 | 224 | 6 |
 | Json | 586 | 0 | 0 | 36 |
@@ -26,13 +26,13 @@ Total: **260,786** lines of code across **867** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **4.8 / 10**
+Overall score: **4.9 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (4/10) — Found 6/14 approved changesets -- score normalized to 4
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Binary-Artifacts** (0/10) — binaries present in source code
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2026.12.1` (2026-11-25)
-- **Last commit**: 2026-11-29
+- **Latest**: `v2026.12.2` (2026-12-01)
+- **Last commit**: 2026-12-01
 
 ## Popularity
 
-- **Stars**: 25,018 · **Forks**: 1,891 · **Open issues**: 4,391 · **Contributors**: 525
+- **Stars**: 25,018 · **Forks**: 1,892 · **Open issues**: 4,391 · **Contributors**: 526
 
 ## Totals (cumulative)
 
-- **Releases**: 147 · **Merged PRs**: 1894 · **Open PRs**: 3 · **Closed issues**: 4389 · **Open issues**: 2 · **Commits**: 10246
+- **Releases**: 148 · **Merged PRs**: 1898 · **Open PRs**: 4 · **Closed issues**: 4389 · **Open issues**: 2 · **Commits**: 10256
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 5 | 30 | 3 | 4 | 0 | 82 |
-| last60d | 2026-10-01 | 12 | 78 | 3 | 12 | 0 | 384 |
-| 90d | 2026-09-01 | 12 | 81 | 3 | 12 | 0 | 394 |
-| last180d | 2026-06-03 | 16 | 101 | 3 | 24 | 0 | 466 |
-| 360d | 2025-12-05 | 32 | 269 | 3 | 65 | 1 | 1290 |
-| last720d | 2024-12-10 | 38 | 318 | 3 | 124 | 1 | 1218 |
+| 30d | 2026-11-01 | 6 | 34 | 4 | 4 | 0 | 94 |
+| last60d | 2026-10-02 | 13 | 82 | 4 | 12 | 0 | 396 |
+| 90d | 2026-09-02 | 13 | 85 | 4 | 12 | 0 | 406 |
+| last180d | 2026-06-04 | 17 | 105 | 4 | 24 | 0 | 478 |
+| 360d | 2025-12-06 | 32 | 273 | 4 | 65 | 1 | 1302 |
+| last720d | 2024-12-11 | 39 | 322 | 4 | 123 | 1 | 1219 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for pipenv lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:19:30Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:16:10Z._
