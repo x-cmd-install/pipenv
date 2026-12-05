@@ -14,11 +14,11 @@ x install pipenv
 
 ## Code insight
 
-Total: **261,060** lines of code across **869** files in the top 5 languages.
+Total: **261,153** lines of code across **871** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 253,030 | 15,632 | 33,079 | 818 |
+| Python | 253,120 | 15,632 | 33,089 | 820 |
 | Html | 4,428 | 12 | 17 | 6 |
 | Toml | 1,939 | 33 | 224 | 6 |
 | Json | 586 | 0 | 0 | 36 |
@@ -43,42 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2026.12.4` (2026-12-03)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-04
 
 ## Popularity
 
-- **Stars**: 25,018 · **Forks**: 1,891 · **Open issues**: 4,391 · **Contributors**: 526
+- **Stars**: 25,018 · **Forks**: 1,892 · **Open issues**: 4,391 · **Contributors**: 526
 
 ## Totals (cumulative)
 
-- **Releases**: 150 · **Merged PRs**: 1907 · **Open PRs**: 4 · **Closed issues**: 4389 · **Open issues**: 2 · **Commits**: 10283
+- **Releases**: 150 · **Merged PRs**: 1909 · **Open PRs**: 7 · **Closed issues**: 4389 · **Open issues**: 2 · **Commits**: 10287
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 7 | 40 | 4 | 4 | 0 | 124 |
-| last60d | 2026-10-05 | 15 | 91 | 4 | 11 | 0 | 426 |
-| 90d | 2026-09-05 | 15 | 94 | 4 | 12 | 0 | 436 |
-| last180d | 2026-06-07 | 19 | 113 | 4 | 23 | 0 | 508 |
-| 360d | 2025-12-09 | 34 | 275 | 4 | 63 | 1 | 1332 |
-| last720d | 2024-12-14 | 41 | 331 | 4 | 122 | 1 | 1245 |
-
-## Distribution status
-
-Reported by **62** distros on [repology.org](https://repology.org/project/pipenv). **2** are ✅ on the latest upstream release, **53** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2026.11.0` | ⚠️ outdated |
-| Debian 14 | `2026.11.0` | ⚠️ outdated |
-| Debian 13 | `2024.0.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2024.0.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2023.12.1` | ⚠️ outdated |
-| Arch | `2026.12.2` | ⚠️ outdated |
-| Homebrew | `2026.12.2` | ⚠️ outdated |
-| Nix unstable | `2026.5.1` | ⚠️ outdated |
-| Void | `2026.9.1` | ⚠️ outdated |
+| 30d | 2026-11-05 | 7 | 40 | 7 | 4 | 0 | 128 |
+| last60d | 2026-10-06 | 15 | 93 | 7 | 11 | 0 | 430 |
+| 90d | 2026-09-06 | 15 | 96 | 7 | 12 | 0 | 440 |
+| last180d | 2026-06-08 | 19 | 114 | 7 | 23 | 0 | 512 |
+| 360d | 2025-12-10 | 33 | 238 | 7 | 61 | 1 | 1336 |
+| last720d | 2024-12-15 | 41 | 332 | 7 | 122 | 1 | 1249 |
 
 ## Improve this data
 
@@ -89,4 +73,4 @@ Install metadata for pipenv lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:32:07Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:33:08Z._
