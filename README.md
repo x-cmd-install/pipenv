@@ -14,11 +14,11 @@ x install pipenv
 
 ## Code insight
 
-Total: **261,153** lines of code across **871** files in the top 5 languages.
+Total: **261,231** lines of code across **871** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 253,120 | 15,632 | 33,089 | 820 |
+| Python | 253,191 | 15,642 | 33,106 | 820 |
 | Html | 4,428 | 12 | 17 | 6 |
 | Toml | 1,939 | 33 | 224 | 6 |
 | Json | 586 | 0 | 0 | 36 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2026.12.4` (2026-12-03)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-06
 
 ## Popularity
 
-- **Stars**: 25,018 · **Forks**: 1,892 · **Open issues**: 4,391 · **Contributors**: 526
+- **Stars**: 25,019 · **Forks**: 1,893 · **Open issues**: 4,391 · **Contributors**: 526
 
 ## Totals (cumulative)
 
-- **Releases**: 150 · **Merged PRs**: 1909 · **Open PRs**: 7 · **Closed issues**: 4389 · **Open issues**: 2 · **Commits**: 10287
+- **Releases**: 150 · **Merged PRs**: 1915 · **Open PRs**: 5 · **Closed issues**: 4389 · **Open issues**: 2 · **Commits**: 10300
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 7 | 40 | 7 | 4 | 0 | 128 |
-| last60d | 2026-10-06 | 15 | 93 | 7 | 11 | 0 | 430 |
-| 90d | 2026-09-06 | 15 | 96 | 7 | 12 | 0 | 440 |
-| last180d | 2026-06-08 | 19 | 114 | 7 | 23 | 0 | 512 |
-| 360d | 2025-12-10 | 33 | 238 | 7 | 61 | 1 | 1336 |
-| last720d | 2024-12-15 | 41 | 332 | 7 | 122 | 1 | 1249 |
+| 30d | 2026-11-06 | 6 | 45 | 5 | 4 | 0 | 120 |
+| last60d | 2026-10-07 | 15 | 98 | 5 | 11 | 0 | 346 |
+| 90d | 2026-09-07 | 15 | 101 | 5 | 12 | 0 | 451 |
+| last180d | 2026-06-09 | 18 | 119 | 5 | 22 | 0 | 525 |
+| 360d | 2025-12-11 | 30 | 244 | 5 | 61 | 1 | 1344 |
+| last720d | 2024-12-16 | 41 | 338 | 5 | 122 | 1 | 1260 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for pipenv lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:33:08Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:56:44Z._
