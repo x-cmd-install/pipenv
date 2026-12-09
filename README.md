@@ -14,11 +14,11 @@ x install pipenv
 
 ## Code insight
 
-Total: **261,456** lines of code across **874** files in the top 5 languages.
+Total: **261,496** lines of code across **874** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 253,429 | 15,643 | 33,160 | 823 |
+| Python | 253,466 | 15,647 | 33,162 | 823 |
 | Html | 4,428 | 12 | 17 | 6 |
 | Toml | 1,939 | 33 | 224 | 6 |
 | Json | 586 | 0 | 0 | 36 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 25,015 · **Forks**: 1,891 · **Open issues**: 4,391 · **Contributors**: 528
+- **Stars**: 25,015 · **Forks**: 1,892 · **Open issues**: 4,391 · **Contributors**: 528
 
 ## Totals (cumulative)
 
-- **Releases**: 152 · **Merged PRs**: 1925 · **Open PRs**: 1 · **Closed issues**: 4389 · **Open issues**: 2 · **Commits**: 10325
+- **Releases**: 152 · **Merged PRs**: 1926 · **Open PRs**: 2 · **Closed issues**: 4389 · **Open issues**: 2 · **Commits**: 10327
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 8 | 54 | 1 | 4 | 0 | 147 |
-| last60d | 2026-10-09 | 17 | 104 | 1 | 8 | 0 | 373 |
-| 90d | 2026-09-09 | 17 | 111 | 1 | 12 | 0 | 478 |
-| last180d | 2026-06-11 | 20 | 129 | 1 | 22 | 0 | 552 |
-| 360d | 2025-12-13 | 32 | 254 | 1 | 61 | 1 | 1371 |
-| last720d | 2024-12-18 | 43 | 347 | 1 | 121 | 1 | 1284 |
+| 30d | 2026-11-09 | 8 | 54 | 1 | 4 | 0 | 149 |
+| last60d | 2026-10-10 | 17 | 105 | 2 | 8 | 0 | 375 |
+| 90d | 2026-09-10 | 17 | 112 | 2 | 12 | 0 | 480 |
+| last180d | 2026-06-12 | 20 | 130 | 2 | 22 | 0 | 554 |
+| 360d | 2025-12-14 | 32 | 255 | 2 | 61 | 1 | 1373 |
+| last720d | 2024-12-19 | 43 | 348 | 2 | 121 | 1 | 1284 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for pipenv lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:32:12Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:01:05Z._
