@@ -3,34 +3,12 @@
   srcname: pipenv
   binname: library/python/pipenv-314
   visiblename: pipenv
-  version: 2026.6.2
-  origversion: null
-  status: outdated
-  summary: Python Development Workflow for Humans.
-  categories:
-    - Development/Python
-- repo: openindiana
-  subrepo: hipster
-  srcname: pipenv
-  binname: library/python/pipenv-39
-  visiblename: pipenv
-  version: 2025.0.4
+  version: 2026.0.3
   origversion: null
   status: legacy
   summary: Python Development Workflow for Humans.
   categories:
     - Development/Python
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: python-pipenv
-  binname: python-pipenv
-  visiblename: python-pipenv
-  version: 2026.12.1
-  origversion: 2026.12.1-1
-  status: outdated
-  summary: Sacred Marriage of Pipfile, Pip, & Virtualenv.
-  licenses:
-    - MIT
 - repo: altsisyphus
   srcname: python3-module-pipenv
   binnames:
@@ -139,17 +117,6 @@
     - venthur@debian.org
   categories:
     - misc
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: python-pipenv
-  binname: python-pipenv
-  visiblename: python-pipenv
-  version: 2026.12.2
-  origversion: 2026.12.2-1
-  status: outdated
-  summary: Sacred Marriage of Pipfile, Pip, & Virtualenv.
-  licenses:
-    - MIT
 - repo: debian_unstable
   subrepo: sid/main
   srcname: pipenv
@@ -249,9 +216,9 @@
 - repo: homebrew
   srcname: pipenv
   visiblename: pipenv
-  version: 2026.12.2
+  version: 2026.12.6
   origversion: null
-  status: outdated
+  status: newest
   summary: Python dependency management tool
 - repo: homebrew
   srcname: pipenv
@@ -302,13 +269,24 @@
     - MIT
   categories:
     - dev-python
+- repo: openindiana
+  subrepo: hipster
+  srcname: pipenv
+  binname: library/python/pipenv
+  visiblename: pipenv
+  version: 2026.0.3
+  origversion: null
+  status: legacy
+  summary: Python Development Workflow for Humans.
+  categories:
+    - Development/Python
 - repo: macports
   srcname: python/pipenv
   binname: pipenv
   visiblename: pipenv
   version: 2026.12.4
   origversion: null
-  status: newest
+  status: outdated
   summary: The officially recommended Python packaging tool.
   maintainers:
     - danchr@macports
@@ -328,13 +306,35 @@
   summary: Sacred Marriage of Pipfile, Pip, & Virtualenv.
   licenses:
     - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: python-pipenv
+  binname: python-pipenv
+  visiblename: python-pipenv
+  version: 2026.12.2
+  origversion: 2026.12.2-1
+  status: outdated
+  summary: Sacred Marriage of Pipfile, Pip, & Virtualenv.
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: python-pipenv
+  binname: python-pipenv
+  visiblename: python-pipenv
+  version: 2026.12.2
+  origversion: 2026.12.2-1
+  status: outdated
+  summary: Sacred Marriage of Pipfile, Pip, & Virtualenv.
+  licenses:
+    - MIT
 - repo: msys2_clang64
   srcname: mingw-w64-python-pipenv
   binname: mingw-w64-clang-x86_64-python-pipenv
   visiblename: mingw-w64-clang-x86_64-python-pipenv
-  version: 2026.12.2
-  origversion: 2026.12.2-1
-  status: outdated
+  version: 2026.12.6
+  origversion: 2026.12.6-1
+  status: newest
   summary: Python Development Workflow for Humans. (mingw-w64)
   licenses:
     - spdx:MIT
@@ -342,9 +342,9 @@
   srcname: mingw-w64-python-pipenv
   binname: mingw-w64-clang-aarch64-python-pipenv
   visiblename: mingw-w64-clang-aarch64-python-pipenv
-  version: 2026.12.2
-  origversion: 2026.12.2-1
-  status: outdated
+  version: 2026.12.6
+  origversion: 2026.12.6-1
+  status: newest
   summary: Python Development Workflow for Humans. (mingw-w64)
   licenses:
     - spdx:MIT
@@ -353,9 +353,9 @@
   srcname: mingw-w64-python-pipenv
   binname: mingw-w64-x86_64-python-pipenv
   visiblename: mingw-w64-x86_64-python-pipenv
-  version: 2026.12.2
-  origversion: 2026.12.2-1
-  status: outdated
+  version: 2026.12.6
+  origversion: 2026.12.6-1
+  status: newest
   summary: Python Development Workflow for Humans. (mingw-w64)
   licenses:
     - spdx:MIT
@@ -363,9 +363,9 @@
   srcname: mingw-w64-python-pipenv
   binname: mingw-w64-ucrt-x86_64-python-pipenv
   visiblename: mingw-w64-ucrt-x86_64-python-pipenv
-  version: 2026.12.2
-  origversion: 2026.12.2-1
-  status: outdated
+  version: 2026.12.6
+  origversion: 2026.12.6-1
+  status: newest
   summary: Python Development Workflow for Humans. (mingw-w64)
   licenses:
     - spdx:MIT
@@ -451,28 +451,6 @@
   srcname: pipenv
   binname: library/python/pipenv
   visiblename: pipenv
-  version: 2026.0.3
-  origversion: null
-  status: legacy
-  summary: Python Development Workflow for Humans.
-  categories:
-    - Development/Python
-- repo: openindiana
-  subrepo: hipster
-  srcname: pipenv
-  binname: library/python/pipenv-314
-  visiblename: pipenv
-  version: 2026.0.3
-  origversion: null
-  status: legacy
-  summary: Python Development Workflow for Humans.
-  categories:
-    - Development/Python
-- repo: openindiana
-  subrepo: hipster
-  srcname: pipenv
-  binname: library/python/pipenv
-  visiblename: pipenv
   version: 2026.6.1
   origversion: null
   status: legacy
@@ -498,6 +476,28 @@
   version: 2026.6.2
   origversion: null
   status: outdated
+  summary: Python Development Workflow for Humans.
+  categories:
+    - Development/Python
+- repo: openindiana
+  subrepo: hipster
+  srcname: pipenv
+  binname: library/python/pipenv-314
+  visiblename: pipenv
+  version: 2026.6.2
+  origversion: null
+  status: outdated
+  summary: Python Development Workflow for Humans.
+  categories:
+    - Development/Python
+- repo: openindiana
+  subrepo: hipster
+  srcname: pipenv
+  binname: library/python/pipenv-39
+  visiblename: pipenv
+  version: 2025.0.4
+  origversion: null
+  status: legacy
   summary: Python Development Workflow for Humans.
   categories:
     - Development/Python
@@ -578,7 +578,7 @@
   srcname: pipenv
   binname: pipenv
   visiblename: pipenv
-  version: 2026.12.4
+  version: 2026.12.6
   origversion: null
   status: newest
   summary: Python Development Workflow for Humans.
@@ -746,21 +746,6 @@
     - universe/misc
 - repo: ubuntu_27_04
   subrepo: tenacious/universe
-  srcname: pipenv
-  binnames:
-    - pipenv
-  visiblename: pipenv
-  version: 2026.8.0
-  origversion: 2026.8.0+ds-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - ileanadumitrescu95@gmail.com
-    - venthur@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_27_04_proposed
-  subrepo: tenacious-proposed/universe
   srcname: pipenv
   binnames:
     - pipenv
