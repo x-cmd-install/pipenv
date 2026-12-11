@@ -47,38 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 25,017 · **Forks**: 1,892 · **Open issues**: 4,391 · **Contributors**: 528
+- **Stars**: 25,016 · **Forks**: 1,892 · **Open issues**: 4,391 · **Contributors**: 528
 
 ## Totals (cumulative)
 
-- **Releases**: 152 · **Merged PRs**: 1926 · **Open PRs**: 2 · **Closed issues**: 4389 · **Open issues**: 2 · **Commits**: 10327
+- **Releases**: 152 · **Merged PRs**: 1926 · **Open PRs**: 5 · **Closed issues**: 4389 · **Open issues**: 2 · **Commits**: 10327
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 7 | 54 | 1 | 4 | 0 | 149 |
-| last60d | 2026-10-11 | 17 | 103 | 2 | 8 | 0 | 375 |
-| 90d | 2026-09-11 | 17 | 112 | 2 | 12 | 0 | 480 |
-| last180d | 2026-06-13 | 20 | 130 | 2 | 22 | 0 | 554 |
-| 360d | 2025-12-15 | 32 | 254 | 2 | 61 | 1 | 1373 |
-| last720d | 2024-12-20 | 43 | 348 | 2 | 120 | 1 | 1283 |
-
-## Distribution status
-
-Reported by **61** distros on [repology.org](https://repology.org/project/pipenv). **6** are ✅ on the latest upstream release, **48** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2026.11.0` | ⚠️ outdated |
-| Debian 14 | `2026.11.0` | ⚠️ outdated |
-| Debian 13 | `2024.0.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2024.0.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2023.12.1` | ⚠️ outdated |
-| Arch | `2026.12.2` | ⚠️ outdated |
-| Homebrew | `2026.12.6` | ✅ latest |
-| Nix unstable | `2026.5.1` | ⚠️ outdated |
-| Void | `2026.9.1` | ⚠️ outdated |
+| 30d | 2026-11-11 | 7 | 53 | 4 | 4 | 0 | 149 |
+| last60d | 2026-10-12 | 15 | 103 | 5 | 8 | 0 | 375 |
+| 90d | 2026-09-12 | 17 | 112 | 5 | 12 | 0 | 480 |
+| last180d | 2026-06-14 | 20 | 130 | 5 | 22 | 0 | 554 |
+| 360d | 2025-12-16 | 32 | 253 | 5 | 59 | 1 | 1373 |
+| last720d | 2024-12-21 | 43 | 348 | 5 | 120 | 1 | 1283 |
 
 ## Improve this data
 
@@ -89,4 +73,4 @@ Install metadata for pipenv lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:56:31Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:49:39Z._
