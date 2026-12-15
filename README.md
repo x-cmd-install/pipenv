@@ -14,11 +14,11 @@ x install pipenv
 
 ## Code insight
 
-Total: **264,508** lines of code across **875** files in the top 5 languages.
+Total: **264,682** lines of code across **875** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 256,481 | 15,962 | 33,668 | 824 |
+| Python | 256,647 | 15,973 | 33,715 | 824 |
 | Html | 4,428 | 12 | 17 | 6 |
 | Toml | 1,939 | 33 | 224 | 6 |
 | Json | 586 | 0 | 0 | 36 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2026.13.0` (2026-12-14)
-- **Last commit**: 2026-12-14
+- **Latest**: `v2026.13.1` (2026-12-14)
+- **Last commit**: 2026-12-15
 
 ## Popularity
 
-- **Stars**: 25,017 · **Forks**: 1,901 · **Open issues**: 4,395 · **Contributors**: 536
+- **Stars**: 25,017 · **Forks**: 1,901 · **Open issues**: 4,395 · **Contributors**: 537
 
 ## Totals (cumulative)
 
-- **Releases**: 153 · **Merged PRs**: 1956 · **Open PRs**: 3 · **Closed issues**: 4392 · **Open issues**: 3 · **Commits**: 10409
+- **Releases**: 154 · **Merged PRs**: 1958 · **Open PRs**: 8 · **Closed issues**: 4392 · **Open issues**: 3 · **Commits**: 10415
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 8 | 81 | 2 | 7 | 1 | 212 |
-| last60d | 2026-10-15 | 16 | 132 | 3 | 11 | 1 | 372 |
-| 90d | 2026-09-15 | 18 | 141 | 3 | 15 | 1 | 560 |
-| last180d | 2026-06-17 | 21 | 160 | 3 | 25 | 1 | 637 |
-| 360d | 2025-12-19 | 32 | 282 | 3 | 62 | 2 | 1456 |
-| last720d | 2024-12-24 | 44 | 378 | 3 | 123 | 2 | 1365 |
+| 30d | 2026-11-15 | 9 | 82 | 7 | 7 | 1 | 218 |
+| last60d | 2026-10-16 | 17 | 130 | 8 | 10 | 1 | 378 |
+| 90d | 2026-09-16 | 19 | 143 | 8 | 15 | 1 | 566 |
+| last180d | 2026-06-18 | 22 | 162 | 8 | 25 | 1 | 643 |
+| 360d | 2025-12-20 | 33 | 284 | 8 | 62 | 2 | 1462 |
+| last720d | 2024-12-25 | 45 | 379 | 8 | 123 | 2 | 1371 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for pipenv lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:04:05Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:48:21Z._
