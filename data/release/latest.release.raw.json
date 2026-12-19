@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/pypa/pipenv/releases/484627947",
-  "assets_url": "https://api.github.com/repos/pypa/pipenv/releases/484627947/assets",
-  "upload_url": "https://uploads.github.com/repos/pypa/pipenv/releases/484627947/assets{?name,label}",
-  "html_url": "https://github.com/pypa/pipenv/releases/tag/v2026.14.1",
-  "id": 484627947,
+  "url": "https://api.github.com/repos/pypa/pipenv/releases/488592259",
+  "assets_url": "https://api.github.com/repos/pypa/pipenv/releases/488592259/assets",
+  "upload_url": "https://uploads.github.com/repos/pypa/pipenv/releases/488592259/assets{?name,label}",
+  "html_url": "https://github.com/pypa/pipenv/releases/tag/v2026.14.2",
+  "id": 488592259,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOBL06l84c4tXr",
-  "tag_name": "v2026.14.1",
+  "node_id": "RE_kwDOBL06l84dH1OD",
+  "tag_name": "v2026.14.2",
   "target_commitish": "main",
-  "name": "Release v2026.14.1",
+  "name": "Release v2026.14.2",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-16T10:09:34Z",
-  "updated_at": "2026-12-16T10:37:59Z",
-  "published_at": "2026-12-16T10:37:40Z",
+  "created_at": "2026-12-18T07:10:50Z",
+  "updated_at": "2026-12-18T23:24:40Z",
+  "published_at": "2026-12-18T23:24:29Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/pypa/pipenv/tarball/v2026.14.1",
-  "zipball_url": "https://api.github.com/repos/pypa/pipenv/zipball/v2026.14.1",
-  "body": "## 🤖 AI-Generated Changelog\n\n## Fixed\n\n- Fixed validation of `pylock.toml` files against PEP 751 specification\n- Fixed pure-python marker narrowing in the resolver when packages have mixed parent markers\n- Fixed Simple API metadata parsing to be more robust and keyed by SHA256 digest\n- Fixed missing type annotations for pylock packages to satisfy mypy\n- Corrected pylock environments metadata handling to omit empty environments and properly record file metadata\n\n## Changed\n\n- Improved pull request template to modernize contribution guidelines, including instructions to run pre-commit before pushing and to name news fragments after the PR number\n\n## Documentation\n\n- Clarified that `pipenv lock` does not fill the pylock skeleton\n- Updated `pylock.md` to reflect current feature list and installer interoperability notes\n\n---\n\n🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.14.0...v2026.14.1\n"
+  "tarball_url": "https://api.github.com/repos/pypa/pipenv/tarball/v2026.14.2",
+  "zipball_url": "https://api.github.com/repos/pypa/pipenv/zipball/v2026.14.2",
+  "body": "## 🤖 AI-Generated Changelog\n\n## Added\n- Support for `pylock.toml` as the only lock file format via new `lock_format` option\n- `pylock.toml` is now read during `check`, `scan`, and `audit` commands when it is the only lock file present\n- Build `pylock.toml` from the pure-python resolver's files\n\n## Fixed\n- Restore lockfiles when adding a package fails, preventing partial/corrupt state\n- Treat `localhost` as a local file URL authority\n- Match Simple API lookup on file names and local indexes\n- Clear the resolver's files once `write()` hands them to pylock\n- Drop incorrectly typed `size` and `upload_time` fields from resolver files\n- Reap older manifest cache schema directories on `lock --clear`\n- Keep micro-version `Requires-Python` bounds exact in markers\n- Omit unpinned marker-excluded packages from `pylock.toml`\n- Correct operator precedence when evaluating markers with `or` groups\n\n## Changed\n- Removed unused `merge_markers` and `normalize_marker_str` internals (refactor with no user-facing impact)\n- Documented resolver-files name, deduplication order, and index comparison behavior\n\n---\n\n🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.14.1...v2026.14.2\n"
 }
