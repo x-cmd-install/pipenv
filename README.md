@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 25,017 · **Forks**: 1,909 · **Open issues**: 4,410 · **Contributors**: 548
+- **Stars**: 25,017 · **Forks**: 1,910 · **Open issues**: 4,410 · **Contributors**: 548
 
 ## Totals (cumulative)
 
-- **Releases**: 159 · **Merged PRs**: 2004 · **Open PRs**: 3 · **Closed issues**: 4406 · **Open issues**: 4 · **Commits**: 10567
+- **Releases**: 159 · **Merged PRs**: 2004 · **Open PRs**: 7 · **Closed issues**: 4406 · **Open issues**: 4 · **Commits**: 10567
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 14 | 121 | 2 | 19 | 2 | 346 |
-| last60d | 2026-10-23 | 19 | 162 | 3 | 22 | 2 | 518 |
-| 90d | 2026-09-23 | 24 | 188 | 3 | 29 | 2 | 728 |
-| last180d | 2026-06-25 | 27 | 207 | 3 | 39 | 2 | 807 |
-| 360d | 2025-12-27 | 38 | 330 | 3 | 76 | 3 | 1628 |
-| last720d | 2025-01-01 | 50 | 425 | 3 | 136 | 3 | 1520 |
+| 30d | 2026-11-23 | 14 | 119 | 6 | 19 | 2 | 346 |
+| last60d | 2026-10-24 | 19 | 160 | 7 | 22 | 2 | 518 |
+| 90d | 2026-09-24 | 24 | 188 | 7 | 29 | 2 | 728 |
+| last180d | 2026-06-26 | 27 | 207 | 7 | 39 | 2 | 807 |
+| 360d | 2025-12-28 | 38 | 330 | 7 | 76 | 3 | 1628 |
+| last720d | 2025-01-02 | 50 | 425 | 7 | 136 | 3 | 1520 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for pipenv lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:50:52Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:42:00Z._
