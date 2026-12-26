@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/pypa/pipenv/releases/497043838",
-  "assets_url": "https://api.github.com/repos/pypa/pipenv/releases/497043838/assets",
-  "upload_url": "https://uploads.github.com/repos/pypa/pipenv/releases/497043838/assets{?name,label}",
-  "html_url": "https://github.com/pypa/pipenv/releases/tag/v2026.16.0",
-  "id": 497043838,
+  "url": "https://api.github.com/repos/pypa/pipenv/releases/497272084",
+  "assets_url": "https://api.github.com/repos/pypa/pipenv/releases/497272084/assets",
+  "upload_url": "https://uploads.github.com/repos/pypa/pipenv/releases/497272084/assets{?name,label}",
+  "html_url": "https://github.com/pypa/pipenv/releases/tag/v2026.17.3",
+  "id": 497272084,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOBL06l84doEl-",
-  "tag_name": "v2026.16.0",
+  "node_id": "RE_kwDOBL06l84do8UU",
+  "tag_name": "v2026.17.3",
   "target_commitish": "main",
-  "name": "Release v2026.16.0",
+  "name": "Release v2026.17.3",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-25T07:05:29Z",
-  "updated_at": "2026-12-25T07:06:15Z",
-  "published_at": "2026-12-25T07:05:51Z",
+  "created_at": "2026-12-25T11:50:31Z",
+  "updated_at": "2026-12-25T11:52:15Z",
+  "published_at": "2026-12-25T11:51:11Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/pypa/pipenv/tarball/v2026.16.0",
-  "zipball_url": "https://api.github.com/repos/pypa/pipenv/zipball/v2026.16.0",
-  "body": "## 🤖 AI-Generated Changelog\n\n## Added\n- Install `pipdeptree` on demand for `graph` and `update` commands, removing it as a vendored dependency\n\n## Changed\n- Vendored pipdeptree's Python graph core into Pipenv directly, simplifying the dependency graph worker and package model\n- Refactored `update` command to build reverse dependencies from installed metadata\n\n## Fixed\n- Reject empty index arguments during `pipenv install` and in `parse_indexes`\n- Reject repeated index arguments in strict `parse_indexes` mode\n- Fail requirements imports on malformed index options, raising `ValueError` instead of exiting\n- Keep the Pipfile entry when upgrading a package by name\n- Keep the file URL of a named archive in the Pipfile\n- Ignore nested projects when naming a source archive\n- Restore Pipfile and lockfiles when uninstall fails, keeping rollback independent of diagnostics\n- Preserve multiline arguments in callable Pipfile scripts\n- Quote shell operators in `cmdify` arguments to prevent unintended shell interpretation\n- Preserve empty, trailing-backslash, and quoted arguments in `cmdify`\n- Preserve backslashes before a final newline in `cmdify`\n- Keep pre-release `Requires-Python` bounds in environment markers\n- Reject ambiguous pylock package sources in direct conversion\n- Separate compact environment markers from file URLs\n- Let the resolver upgrade conflicting installed dependents\n- Avoid Invoke terminal reads during releases on Python 3.14\n\n## Performance\n- Reuse resolver parsing results and balance CI workers\n- Delegate standard PyPI prefetch to the Python backend\n- Reuse requirement keys and filter versions once per pass\n- Reuse wheel tag sets and avoid redundant index tracking\n\n## Documentation\n- Clarify uv support for pylock default groups\n- Remove unsupported `install`, `lock`, and `upgrade` options from CLI docs\n- Remove two unsupported environment variables from docs\n- Correct `--verbose` flag position in script troubleshooting docs\n\n---\n\n🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.15.0...v2026.16.0\n"
+  "tarball_url": "https://api.github.com/repos/pypa/pipenv/tarball/v2026.17.3",
+  "zipball_url": "https://api.github.com/repos/pypa/pipenv/zipball/v2026.17.3",
+  "body": "## 🤖 AI-Generated Changelog\r\n\r\n## Fixed\r\n\r\n- Reject overlapping dev pins before writing pylock to prevent invalid lock file generation\r\n- Restore installable development lock for releases to ensure correct dependency resolution\r\n- Reject overlapping development dependency pins before writing the lockfile, preventing invalid lock states\r\n- Restore installable development lock for release workflows\r\n- Treat HTTP `Vary` header mismatches as cache misses instead of cache hits, ensuring correct dependency resolution when cached responses no longer match request headers\r\n\r\n---\r\n\r\n🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.17.2...v2026.17.3\r\n"
 }
