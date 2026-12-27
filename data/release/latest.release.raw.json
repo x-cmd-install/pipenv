@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/pypa/pipenv/releases/497272084",
-  "assets_url": "https://api.github.com/repos/pypa/pipenv/releases/497272084/assets",
-  "upload_url": "https://uploads.github.com/repos/pypa/pipenv/releases/497272084/assets{?name,label}",
-  "html_url": "https://github.com/pypa/pipenv/releases/tag/v2026.17.3",
-  "id": 497272084,
+  "url": "https://api.github.com/repos/pypa/pipenv/releases/498329673",
+  "assets_url": "https://api.github.com/repos/pypa/pipenv/releases/498329673/assets",
+  "upload_url": "https://uploads.github.com/repos/pypa/pipenv/releases/498329673/assets{?name,label}",
+  "html_url": "https://github.com/pypa/pipenv/releases/tag/v2026.17.4",
+  "id": 498329673,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,20 +25,32 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOBL06l84do8UU",
-  "tag_name": "v2026.17.3",
+  "node_id": "RE_kwDOBL06l84ds-hJ",
+  "tag_name": "v2026.17.4",
   "target_commitish": "main",
-  "name": "Release v2026.17.3",
+  "name": "Release v2026.17.4",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-25T11:50:31Z",
-  "updated_at": "2026-12-25T11:52:15Z",
-  "published_at": "2026-12-25T11:51:11Z",
+  "created_at": "2026-12-26T11:16:06Z",
+  "updated_at": "2026-12-26T11:16:53Z",
+  "published_at": "2026-12-26T11:16:32Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/pypa/pipenv/tarball/v2026.17.3",
-  "zipball_url": "https://api.github.com/repos/pypa/pipenv/zipball/v2026.17.3",
-  "body": "## 🤖 AI-Generated Changelog\r\n\r\n## Fixed\r\n\r\n- Reject overlapping dev pins before writing pylock to prevent invalid lock file generation\r\n- Restore installable development lock for releases to ensure correct dependency resolution\r\n- Reject overlapping development dependency pins before writing the lockfile, preventing invalid lock states\r\n- Restore installable development lock for release workflows\r\n- Treat HTTP `Vary` header mismatches as cache misses instead of cache hits, ensuring correct dependency resolution when cached responses no longer match request headers\r\n\r\n---\r\n\r\n🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.17.2...v2026.17.3\r\n"
+  "tarball_url": "https://api.github.com/repos/pypa/pipenv/tarball/v2026.17.4",
+  "zipball_url": "https://api.github.com/repos/pypa/pipenv/zipball/v2026.17.4",
+  "body": "## 🤖 AI-Generated Changelog\n\n## Performance\n\n- Improved startup time by deferring loading of `urllib3`, `ssl`, and `http.client` modules until they are needed\n\n## Fixed\n\n- Expanded variables in `WORKON_HOME` environment setting again\n- Excluded paths with query parameters from PyPI mirror URL matching\n- Applied URL scheme detection to all remaining source checks for consistent `verify_ssl` classification\n- Honored explicit refs in Git SSH shorthand during dependency resolution\n- Expanded Git SSH shorthand in Pipfile entries before resolution\n- Preserved concurrent Pipfile edits during upgrade rollback; restored Pipfile and lockfiles when an upgrade fails\n- Written virtualenv `.project` file as UTF-8 to avoid encoding errors on non-ASCII paths\n- Printed Python paths, pip output, pyenv/asdf output, and exception text without Rich markup parsing or emoji codes, preventing garbled output on affected systems\n\n## Security\n\n- Enforced TLS 1.2 as a minimum floor in vendored pip and urllib3\n- Secured distlib HTTPS connections and removed trusted-host credentials from vendored pip\n\n## Changed\n\n- Enforced Ruff linting and formatting across source and tests for consistent code style\n- Modernized Python type annotations and improved error chaining across the codebase\n\n---\n\n🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.17.3...v2026.17.4\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/pypa/pipenv/releases/498329673/reactions",
+    "total_count": 1,
+    "+1": 1,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  }
 }
