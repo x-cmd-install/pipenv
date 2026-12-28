@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/pypa/pipenv/releases/498329673",
-  "assets_url": "https://api.github.com/repos/pypa/pipenv/releases/498329673/assets",
-  "upload_url": "https://uploads.github.com/repos/pypa/pipenv/releases/498329673/assets{?name,label}",
-  "html_url": "https://github.com/pypa/pipenv/releases/tag/v2026.17.4",
-  "id": 498329673,
+  "url": "https://api.github.com/repos/pypa/pipenv/releases/499319461",
+  "assets_url": "https://api.github.com/repos/pypa/pipenv/releases/499319461/assets",
+  "upload_url": "https://uploads.github.com/repos/pypa/pipenv/releases/499319461/assets{?name,label}",
+  "html_url": "https://github.com/pypa/pipenv/releases/tag/v2026.18.0",
+  "id": 499319461,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,32 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOBL06l84ds-hJ",
-  "tag_name": "v2026.17.4",
+  "node_id": "RE_kwDOBL06l84dwwKl",
+  "tag_name": "v2026.18.0",
   "target_commitish": "main",
-  "name": "Release v2026.17.4",
+  "name": "Release v2026.18.0",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-26T11:16:06Z",
-  "updated_at": "2026-12-26T11:16:53Z",
-  "published_at": "2026-12-26T11:16:32Z",
+  "created_at": "2026-12-27T07:39:46Z",
+  "updated_at": "2026-12-27T08:49:07Z",
+  "published_at": "2026-12-27T08:10:31Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/pypa/pipenv/tarball/v2026.17.4",
-  "zipball_url": "https://api.github.com/repos/pypa/pipenv/zipball/v2026.17.4",
-  "body": "## 🤖 AI-Generated Changelog\n\n## Performance\n\n- Improved startup time by deferring loading of `urllib3`, `ssl`, and `http.client` modules until they are needed\n\n## Fixed\n\n- Expanded variables in `WORKON_HOME` environment setting again\n- Excluded paths with query parameters from PyPI mirror URL matching\n- Applied URL scheme detection to all remaining source checks for consistent `verify_ssl` classification\n- Honored explicit refs in Git SSH shorthand during dependency resolution\n- Expanded Git SSH shorthand in Pipfile entries before resolution\n- Preserved concurrent Pipfile edits during upgrade rollback; restored Pipfile and lockfiles when an upgrade fails\n- Written virtualenv `.project` file as UTF-8 to avoid encoding errors on non-ASCII paths\n- Printed Python paths, pip output, pyenv/asdf output, and exception text without Rich markup parsing or emoji codes, preventing garbled output on affected systems\n\n## Security\n\n- Enforced TLS 1.2 as a minimum floor in vendored pip and urllib3\n- Secured distlib HTTPS connections and removed trusted-host credentials from vendored pip\n\n## Changed\n\n- Enforced Ruff linting and formatting across source and tests for consistent code style\n- Modernized Python type annotations and improved error chaining across the codebase\n\n---\n\n🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.17.3...v2026.17.4\n",
-  "reactions": {
-    "url": "https://api.github.com/repos/pypa/pipenv/releases/498329673/reactions",
-    "total_count": 1,
-    "+1": 1,
-    "-1": 0,
-    "laugh": 0,
-    "hooray": 0,
-    "confused": 0,
-    "heart": 0,
-    "rocket": 0,
-    "eyes": 0
-  }
+  "tarball_url": "https://api.github.com/repos/pypa/pipenv/tarball/v2026.18.0",
+  "zipball_url": "https://api.github.com/repos/pypa/pipenv/zipball/v2026.18.0",
+  "body": "## 🤖 AI-Generated Changelog\n\n## Bug Fixes\n\n- **Virtual environment management**\n  - Recreate a virtualenv in the same location and keep the destination path consistent across retries\n  - Abort virtualenv replacement if partial removal leaves it in a broken state; keep retrying when mounted on a volume\n  - Keep the existing virtualenv when `--python` names the Python already in use\n  - Keep existing virtualenvs when `PIPENV_PYTHON` is set\n  - Stop if the virtualenv to replace cannot be removed\n\n- **Python version & specifiers**\n  - Recognise `==`, `===`, and `~=` operators in `python_version` specifiers\n  - Isolate Python version probes from startup hooks so version detection is unaffected by shell hooks\n\n- **Index & URL handling**\n  - Recognise index URLs with default ports (80/443) or a trailing dot as equivalent to their canonical forms\n  - Omit default HTTP and HTTPS ports from generated source names\n  - Derive generated source names from the hostname rather than the full netloc\n  - Match `pip.conf` `trusted-host` entries against the index host exactly\n  - Preserve spaces in local file index paths\n\n- **SSH & Git**\n  - Fix expansion of user-less git SSH shorthand (`git@host:path`) to remain home-relative\n  - Keep local paths out of git SSH shorthand expansion\n\n- **TOML & Pipfile**\n  - Preserve multiline string values during `cleanup_toml`\n  - Warn that the Pipfile must be updated before running `pipenv lock`\n\n- **Terminal & stdin handling**\n  - Skip Safety prompts when stdin is closed\n  - Handle a closed stdin in `pipenv init` and `pipenv audit`\n  - Install Safety without requiring a terminal in `check` and `scan`\n  - Let `pipenv audit` run without a terminal\n\n- **Cache**\n  - Make `PIPENV_CACHE_DIR` absolute and apply it in every resolver\n  - Refuse to clear a cache directory that contains more than just cached data\n\n- **CLI**\n  - Exit with status 1 if `pipenv remove` fails\n  - Keep `pipenv uninstall` from writing an incomplete lock file\n  - Show the complete help text for every command\n\n## Documentation\n\n- Add a diagnostic guide with verbose output examples and link the related news fragment\n\n## Vendored Dependencies\n\n- Update Pythonfinder to 3.0.5\n\n---\n\n🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.17.4...v2026.18.0\n"
 }
